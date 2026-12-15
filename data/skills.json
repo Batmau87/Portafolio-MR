@@ -8,9 +8,11 @@
         {
           "name": "Unity",
           "level": null,
-          "did": "IA de enemigos por oportunidades, jugador en primera persona con físicas satisfactorias, autos básicos, mecánicas de disparo e IA con NavMesh.",
+          "did": "Es el motor de One Night at FredBear's, el Muro de las Lágrimas VR y Nestfall. En FredBear's hice IA de enemigos por oportunidades, jugador en primera persona con físicas satisfactorias, autos básicos, mecánicas de disparo e IA con NavMesh.",
           "projects": [
-            "one-night-at-fredbears"
+            "one-night-at-fredbears",
+            "muro-de-las-lagrimas-vr",
+            "nestfall"
           ]
         },
         {

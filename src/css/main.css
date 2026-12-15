@@ -48,6 +48,12 @@ body{margin:0;background:#030304}
 .it.on .tile{transform:scale(1.14);box-shadow:0 0 36px rgba(111,124,255,.6),inset 0 1px 0 rgba(255,255,255,.6)}
 .it.on h3{font-weight:500;font-size:30px}
 .it.past{opacity:0;pointer-events:none}
+.xmb .stp{position:absolute;left:calc(var(--ax) - 150px);top:262px;z-index:11;display:flex;flex-direction:column;gap:10px}
+.xmb .stp button{width:42px;height:42px;padding:0;border-radius:50%;display:grid;place-items:center;color:var(--tx);cursor:pointer;font:inherit;transition:opacity .3s,transform .3s}
+.xmb .stp button:disabled{opacity:.28;cursor:default}
+.xmb .stp button:not(:disabled):hover{transform:scale(1.08)}
+.xmb .stp svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.xmb .stp:focus-within{z-index:13}
 .xmb .info{position:absolute;right:48px;bottom:84px;width:440px;padding:30px;border-radius:24px;z-index:12}
 .info h2{font-weight:300;font-style:italic;font-size:44px;line-height:1.05;letter-spacing:-.02em;margin:12px 0 16px}
 .info p.d{color:#d5d9e1;min-height:78px}
@@ -175,11 +181,16 @@ canvas[data-liquid]{display:block;width:100%;height:100%}
   .endlogo{height:clamp(180px,34vw,300px);margin-top:72px}
   .elw{margin-left:20px;max-width:calc(100% - 40px)}
   .ft{flex-wrap:wrap;gap:10px 24px}
-  .xmb{--ax:110px;height:auto;padding-top:544px;padding-bottom:24px}
-  .xmb .lqi,.xmb .clk{display:none}
-  .xmb .cats{top:44px}
-  .xmb .cue{left:20px;top:8px}
-  .xmb .items{top:224px}
+  .xmb{--ax:110px;height:auto;padding-top:0;padding-bottom:24px}
+  .xmb .lqi,.xmb .clk,.xmb .stp{display:none}
+  .xmb .cats{position:relative;left:auto;top:auto;transform:none!important;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x proximity;gap:4px;padding:46px 20px 52px;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+  .xmb .cats::-webkit-scrollbar{display:none}
+  .cat{flex:none;width:96px;scroll-snap-align:center;touch-action:pan-x pan-y}
+  .cat .ico{width:72px;height:72px;border-radius:20px}
+  .xmb .cue{left:20px;top:10px}
+  .xmb .items{position:relative;left:auto;top:auto;transform:none!important;margin:0 20px 30px;padding-top:4px}
+  .it{height:88px;margin-bottom:8px;touch-action:pan-y}
+  .it.past{opacity:.62;pointer-events:auto}
   .xmb .info{position:relative;left:auto;right:auto;bottom:auto;width:auto;margin:0 20px;padding:22px}
   .info h2{font-size:30px}
   .info p.d{min-height:0;font-size:15px}
@@ -193,7 +204,6 @@ canvas[data-liquid]{display:block;width:100%;height:100%}
   .cards{row-gap:40px}
   .ab .pt{grid-column:1 / span 5}
   .ab .tx{grid-column:1 / -1}
-  .xmb{padding-top:564px}
   .xmb .info{margin:0 28px}
   .xmb .info .pv{aspect-ratio:21/8}
   .xmb .lead{margin:32px 28px 0}
@@ -401,6 +411,12 @@ html{scroll-behavior:smooth;scroll-padding-top:12px}
 .hero .cv{position:absolute;inset:0;display:grid;place-items:center}
 .hero .cv svg{width:140px;height:140px;stroke:rgba(238,241,246,.25);fill:none;stroke-width:.8}
 .hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 35%;display:block}
+.hero.po{background:#05060c}
+.hero.po .pbg{position:absolute;inset:-60px;opacity:.5;filter:blur(36px) saturate(1.25)}
+.hero.po .pbg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.hero.po>img{inset:auto;top:0;right:max(6vw,32px);left:auto;height:100%;width:auto;max-width:46vw;object-fit:contain;object-position:right center;box-shadow:0 0 80px rgba(60,70,220,.35)}
+.hero.po h1{font-size:clamp(60px,10vw,150px)}
+@media (max-width:860px){.hero.po{height:auto;background:none}.hero.po .pbg,.hero.po .scrim{display:none}.hero.po>img{position:relative;inset:auto;right:auto;left:auto;display:block;width:100%;max-width:none;height:auto;box-shadow:none}.hero.po .t{position:relative;left:auto;right:auto;bottom:auto;padding:14px 20px 0}.hero.po h1{font-size:clamp(54px,17vw,110px);margin-left:-4px}}
 .hero h1.l{font-size:clamp(60px,10vw,150px)}
 .hero h1.m{font-size:clamp(40px,6.6vw,100px);line-height:.96;letter-spacing:-.03em}
 .s3{grid-column:span 3}

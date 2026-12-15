@@ -11,16 +11,16 @@
       ],
       "year": "2026",
       "duration": "Enero a diciembre de 2026",
-      "status": "Early access / beta",
-      "context": "Tesis de la carrera.",
-      "team": "Lo desarrollé junto a Sebastián Pérez.",
-      "summary": "Videojuego multijugador asimétrico de hormigas mineras contra su Reina infectada.",
-      "role": "Programación, diseño, UI, música y modelos de ítems",
+      "status": "Demo gratis para PC",
+      "context": "Es nuestra tesis de Diseño de Medios Interactivos en la USFQ, con Mark Bueno como tutor. Las hormigas bajan a la cueva, minan, venden el mineral y compran mejoras para llegar a la Cámara Real. Lo difícil es el regreso: con la mochila llena van lentas y la Reina caza a las que suben cargadas.",
+      "team": "Lo desarrollé junto a Sebastián Pérez, que hizo la red, la Reina y los sistemas.",
+      "summary": "Juego multijugador en línea para PC, en primera persona. Cuatro hormigas mineras excavan un hormiguero contra su Reina, que controla otro jugador y está infectada por un hongo.",
+      "role": "Mundo, arte y audio",
       "did": [
-        "Cueva procedural: semilla, tamaño de las salas, sistema de minado y de minerales.",
-        "Apartado visual: logo, paneles de UI, tipografías y póster.",
-        "Música compuesta en Reaper y dividida por instrumentos.",
-        "Modelos de ítems (pistola, escopeta, rifle y radar) y búsqueda de modelos externos en Sketchfab.",
+        "Mundo: la cueva y su entorno, con generación procedural (semilla, tamaño de las salas, minado y minerales).",
+        "Arte 3D: la hormiga, los objetos y los modelos de ítems (pistola, escopeta, rifle y radar).",
+        "Efectos visuales y apartado gráfico: logo, paneles de UI, tipografías y póster.",
+        "Audio: la música, compuesta en Reaper y dividida por instrumentos, y los sonidos del juego.",
         "Diseño de mecánicas y balance."
       ],
       "tools": [
@@ -30,23 +30,46 @@
         "Maya",
         "Reaper"
       ],
-      "specs": {},
+      "specs": {
+        "Players": "2 a 5 (4 hormigas y la Reina)",
+        "Platform": "PC, en línea",
+        "Match": "Hasta 20 minutos"
+      },
       "challenge": null,
       "solution": null,
       "learned": null,
       "results": [],
-      "links": [],
+      "links": [
+        {
+          "label": "Demo en itch.io",
+          "url": "https://rvl-studio.itch.io/nestfall"
+        },
+        {
+          "label": "Página en la USFQ",
+          "url": "https://interactivosusfq.com/nestfall/"
+        }
+      ],
       "credits": [
         {
           "name": "Sebastián Pérez",
-          "role": "codesarrollo"
+          "role": "codesarrollo: red, Reina y sistemas"
+        },
+        {
+          "name": "Modelos de Sketchfab",
+          "role": "20 modelos con licencia CC BY. Los autores están en el documento de tesis"
         }
       ],
       "cover": {
-        "src": "nestfall-arte-hormiga.jpg",
-        "alt": "Una hormiga minera con casco amarillo y pico azul, con una mosca sobre el casco, dentro de la cueva."
+        "src": "posternestfall2.png",
+        "alt": "Póster de Nestfall: hormigas mineras en un túnel con el logo del juego y el texto \"A game by Sebastián Pérez & Mauricio Rivera\"."
       },
       "gallery": [
+        {
+          "src": "nestfall-arte-hormiga.jpg",
+          "span": 12,
+          "alt": "Una hormiga minera con casco amarillo y pico azul, con una mosca sobre el casco, dentro de la cueva.",
+          "caption": "Hormiga minera"
+        },
         {
           "src": "nestfall-paso-picar.jpg",
           "alt": "Una hormiga minera picando una roca con cristales verdes.",
@@ -105,19 +128,13 @@
           "src": "nestfall-portada.jpg",
           "alt": "Arte de portada: hormigas mineras en un túnel con la Reina al fondo.",
           "caption": "Portada",
-          "span": 4
-        },
-        {
-          "src": "posternestfall2.png",
-          "alt": "Póster de Nestfall: a game by Sebastián Pérez & Mauricio Rivera.",
-          "caption": "Póster",
-          "span": 4
+          "span": 6
         },
         {
           "src": "nestfall-logo.png",
           "alt": "Logo de Nestfall: letras amarillas sobre una hoja verde, con una hormiga con casco.",
           "caption": "Logo",
-          "span": 4
+          "span": 6
         }
       ],
       "video": null,

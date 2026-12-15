@@ -60,6 +60,8 @@
     var st = { cat: 0, item: 0, touched: false };
     var pad = function (n) { return (n < 10 ? '0' : '') + n; };
     var SVG = 'http://www.w3.org/2000/svg';
+    var mq = W.matchMedia ? W.matchMedia('(max-width:860px)') : { matches: false };
+    var stepUp, stepDown;
 
     function bg(ci, ii) {
       return 'linear-gradient(135deg, hsl(' + (214 + (((ci * 3 + ii) * 19) % 84)) + ' 58% 21%), hsl(' + (240 + (((ci * 3 + ii) * 19) % 70)) + ' 55% 6%) 72%)';
@@ -101,8 +103,13 @@
       qa('.it', itemsEl).forEach(function (a, n) {
         a.classList.toggle('on', n === ii);
         a.classList.toggle('past', n < ii);
-        a.tabIndex = n < ii ? -1 : 0;
+        a.tabIndex = (n < ii && !mq.matches) ? -1 : 0;
       });
+      if (stepUp) { stepUp.disabled = ii === 0; stepDown.disabled = ii >= c.items.length - 1; stepUp.parentNode.style.display = c.items.length > 1 ? '' : 'none'; }
+      if (mq.matches && catBtns[st.cat] && catsEl.scrollTo) {
+        var b = catBtns[st.cat];
+        catsEl.scrollTo({ left: Math.max(0, b.offsetLeft - (catsEl.clientWidth - b.offsetWidth) / 2), behavior: 'smooth' });
+      }
       pv.style.background = bg(st.cat, ii);
       pvPath.setAttribute('d', c.d);
       pvT.textContent = c.label + ' · preview';
@@ -125,6 +132,31 @@
       st.item = n; st.touched = true; paint();
     }
     catBtns.forEach(function (b, n) { b.addEventListener('click', function () { pickCat(n, true); }); });
+
+    /* botones para subir y bajar de item (escritorio; en móvil se ve la lista completa) */
+    var stp = D.createElement('div'); stp.className = 'stp';
+    function stepBtn(label, d) {
+      var b = D.createElement('button'); b.type = 'button'; b.className = 'glass'; b.setAttribute('aria-label', label);
+      var s = D.createElementNS(SVG, 'svg'), p = D.createElementNS(SVG, 'path');
+      s.setAttribute('viewBox', '0 0 24 24'); s.setAttribute('aria-hidden', 'true'); p.setAttribute('d', d); s.appendChild(p); b.appendChild(s);
+      stp.appendChild(b); return b;
+    }
+    stepUp = stepBtn(RVL.lang === 'en' ? 'Previous item' : 'Item anterior', 'M6 15l6-6 6 6');
+    stepDown = stepBtn(RVL.lang === 'en' ? 'Next item' : 'Item siguiente', 'M6 9l6 6 6-6');
+    stepUp.addEventListener('click', function () { pickItem(st.item - 1); });
+    stepDown.addEventListener('click', function () { pickItem(st.item + 1); });
+    xmb.insertBefore(stp, itemsEl);
+
+    /* deslizar a los lados sobre la lista o el panel cambia de categoría */
+    var sx = 0, sy = 0, sw = false;
+    [itemsEl, info].forEach(function (el) {
+      el.addEventListener('touchstart', function (e) { var t = e.touches[0]; sx = t.clientX; sy = t.clientY; sw = e.touches.length === 1; }, { passive: true });
+      el.addEventListener('touchend', function (e) {
+        if (!sw) return; sw = false;
+        var t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
+        if (Math.abs(dx) > 56 && Math.abs(dx) > Math.abs(dy) * 1.6) pickCat(st.cat + (dx < 0 ? 1 : -1), true);
+      }, { passive: true });
+    });
     xmb.addEventListener('keydown', function (e) {
       if (e.altKey || e.ctrlKey || e.metaKey) return;
       var k = e.key;

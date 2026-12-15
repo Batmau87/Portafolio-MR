@@ -37,26 +37,33 @@
   "projects": {
     "nestfall": {
       "duration": "January to December 2026",
-      "context": "Degree thesis.",
-      "team": "I developed it together with Sebastián Pérez.",
-      "summary": "Asymmetric multiplayer game: mining ants against their infected Queen.",
-      "role": "Programming, design, UI, music and item models",
+      "context": "It is our thesis for Interactive Media Design at USFQ, supervised by Mark Bueno. The ants go down into the cave, mine, sell the ore and buy upgrades to reach the Royal Chamber. The hard part is the way back: with full backpacks they are slow, and the Queen hunts the ants that climb back loaded.",
+      "team": "I developed it together with Sebastián Pérez, who made the networking, the Queen and the systems.",
+      "summary": "Online multiplayer game for PC, in first person. Four mining ants dig into an anthill against their Queen, who is played by another person and infected by a fungus.",
+      "role": "World, art and audio",
       "did": [
-        "Procedural cave: seed, room size, mining system and minerals.",
-        "Visual side: logo, UI panels, typefaces and poster.",
-        "Music composed in Reaper and split by instrument.",
-        "Item models (pistol, shotgun, rifle and radar) and sourcing external models on Sketchfab.",
+        "World: the cave and its environment, with procedural generation (seed, room size, mining and minerals).",
+        "3D art: the ant, the objects and the item models (pistol, shotgun, rifle and radar).",
+        "Visual effects and graphics: logo, UI panels, typefaces and poster.",
+        "Audio: the music, composed in Reaper and split by instrument, and the game's sounds.",
         "Mechanics design and balance."
       ],
       "credits": [
         {
-          "role": "co-developer"
+          "role": "co-developer: networking, Queen and systems"
+        },
+        {
+          "role": "20 models under CC BY. The authors are listed in the thesis document"
         }
       ],
       "cover": {
-        "alt": "A mining ant with a yellow hard hat and a blue pickaxe, with a fly on its helmet, inside the cave."
+        "alt": "Nestfall poster: mining ants in a tunnel with the game logo and the text \"A game by Sebastián Pérez & Mauricio Rivera\"."
       },
       "gallery": [
+        {
+          "alt": "A mining ant with a yellow hard hat and a blue pickaxe, with a fly on its helmet, inside the cave.",
+          "caption": "Mining ant"
+        },
         {
           "alt": "A mining ant hitting a rock with green crystals.",
           "caption": "Mining a rock"
@@ -98,17 +105,27 @@
           "caption": "Cover"
         },
         {
-          "alt": "Nestfall poster: a game by Sebastián Pérez & Mauricio Rivera.",
-          "caption": "Poster"
-        },
-        {
           "alt": "Nestfall logo: yellow letters over a green leaf, with an ant in a hard hat.",
           "caption": "Logo"
         }
       ],
       "logo": {
         "alt": "Nestfall logo"
-      }
+      },
+      "status": "Free demo for PC",
+      "specs": {
+        "Players": "2 to 5 (4 ants and the Queen)",
+        "Platform": "PC, online",
+        "Match": "Up to 20 minutes"
+      },
+      "links": [
+        {
+          "label": "Demo on itch.io"
+        },
+        {
+          "label": "Page at USFQ"
+        }
+      ]
     },
     "one-night-at-fredbears": {
       "duration": "January to May 2024",
@@ -246,7 +263,7 @@
       "name": "Video games",
       "items": [
         {
-          "did": "Chance-based enemy AI, a first-person player with satisfying physics, basic cars, shooting mechanics and NavMesh AI."
+          "did": "It is the engine for One Night at FredBear's, Muro de las Lágrimas VR and Nestfall. In FredBear's I made chance-based enemy AI, a first-person player with satisfying physics, basic cars, shooting mechanics and NavMesh AI."
         },
         {},
         {

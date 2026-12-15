@@ -371,6 +371,7 @@ export function renderProject(ctx, { project: p, index, projects, images }) {
   const { site, ui } = ctx;
   const imgs = images[p.slug] || {};
   const cover = p.cover && imgs[p.cover.src];
+  const portrait = !!cover && cover.width / cover.height < 0.95;
   const L = ui.fieldLabels;
   const facts = [
     [L.type, has(p.type) ? p.type.map(typeLabel).join(' · ') : null],
@@ -384,8 +385,9 @@ export function renderProject(ctx, { project: p, index, projects, images }) {
   const next = projects[(index + 1) % projects.length];
   const body = `
   <p class="wrap crumb mono"><a href="${ctx.href('home')}#work">Work</a> / ${pad(index + 1)} — ${esc(p.name)}</p>
-  <div class="hero">
-    ${coverBlock(cover, p, ctx, { sizes: '100vw', eager: true })}
+  <div class="hero${portrait ? ' po' : ''}">
+    ${portrait ? `<div class="pbg" aria-hidden="true">${coverBlock(cover, { ...p, cover: { ...p.cover, alt: '' } }, ctx, { sizes: '40vw', eager: false })}</div>` : ''}
+    ${coverBlock(cover, p, ctx, { sizes: portrait ? '(min-width: 861px) 46vw, 100vw' : '100vw', eager: true })}
     <div class="scrim"></div>
     <div class="t"><h1 class="${hexOfName(p.name)}">${esc(p.name)}</h1></div>
   </div>
