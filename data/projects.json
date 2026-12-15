@@ -66,75 +66,63 @@
       "gallery": [
         {
           "src": "nestfall-arte-hormiga.jpg",
-          "span": 12,
           "alt": "Una hormiga minera con casco amarillo y pico azul, con una mosca sobre el casco, dentro de la cueva.",
           "caption": "Hormiga minera"
         },
         {
           "src": "nestfall-paso-picar.jpg",
           "alt": "Una hormiga minera picando una roca con cristales verdes.",
-          "caption": "Picando una roca",
-          "span": 6
+          "caption": "Picando una roca"
         },
         {
           "src": "nestfall-paso-bajar.jpg",
           "alt": "Dos hormigas mineras junto a una roca con cristales verdes y una plataforma con símbolo verde.",
-          "caption": "Dos hormigas, una roca y la cueva",
-          "span": 6
+          "caption": "Dos hormigas, una roca y la cueva"
         },
         {
           "src": "nestfall-zona-2.jpg",
           "alt": "Rocas con cristales rojos y fósforos en el suelo de la cueva.",
-          "caption": "Zona 2",
-          "span": 6
+          "caption": "Zona 2"
         },
         {
           "src": "nestfall-zona-3.jpg",
           "alt": "Cueva con vetas de lava brillantes entre la tierra.",
-          "caption": "Zona 3",
-          "span": 6
+          "caption": "Zona 3"
         },
         {
           "src": "nestfall-arte-reina.jpg",
           "alt": "La Reina infectada, una hormiga marrón con hongos amarillos creciendo en el cuerpo.",
-          "caption": "La Reina infectada",
-          "span": 6
+          "caption": "La Reina infectada"
         },
         {
           "src": "nestfall-lobby.jpg",
           "alt": "El lobby del juego, una sala con luces cálidas y objetos de la colonia.",
-          "caption": "Lobby",
-          "span": 6
+          "caption": "Lobby"
         },
         {
           "src": "nestfall-base-tienda.jpg",
           "alt": "La tienda de la base, una caseta de madera sobre la tierra, con una hormiga al lado.",
-          "caption": "Base y tienda",
-          "span": 6
+          "caption": "Base y tienda"
         },
         {
           "src": "nestfall-hormiga.png",
           "alt": "Render de la cabeza de la hormiga minera con casco amarillo y una mosca encima.",
-          "caption": "Hormiga minera",
-          "span": 3
+          "caption": "Hormiga minera"
         },
         {
           "src": "nestfall-reina.png",
           "alt": "Render de la cabeza de la Reina infectada con hongos amarillos.",
-          "caption": "Reina",
-          "span": 3
+          "caption": "Reina"
         },
         {
           "src": "nestfall-portada.jpg",
           "alt": "Arte de portada: hormigas mineras en un túnel con la Reina al fondo.",
-          "caption": "Portada",
-          "span": 6
+          "caption": "Portada"
         },
         {
           "src": "nestfall-logo.png",
           "alt": "Logo de Nestfall: letras amarillas sobre una hoja verde, con una hormiga con casco.",
-          "caption": "Logo",
-          "span": 6
+          "caption": "Logo"
         }
       ],
       "video": null,
@@ -193,27 +181,54 @@
         }
       ],
       "cover": {
-        "src": "fredbears-main.png",
-        "alt": "Una habitación oscura de la pizzería con una pantalla verde y un escritorio de control, vista en realidad virtual."
+        "src": "fredbears-animatronico.jpg",
+        "alt": "Un animatrónico con sombrero en un pasillo oscuro de piso ajedrezado."
       },
       "gallery": [
         {
-          "src": "fredbears-desk.png",
-          "alt": "El escritorio de control con monitores y botones, en la oficina de la pizzería.",
-          "caption": "Escritorio",
-          "span": 8
+          "src": "fredbears-menu.jpg",
+          "alt": "El título One Night at FredBear's con el botón Start Night.",
+          "caption": "Menú principal"
         },
         {
-          "src": "fredbears-hall.png",
-          "alt": "Un pasillo oscuro de piso ajedrezado con un animatrónico al fondo.",
-          "caption": "Pasillo",
-          "span": 4
+          "src": "fredbears-monitor-12am.jpg",
+          "alt": "El monitor de cámaras y el mapa de la oficina a las 12 AM, con 99% de energía.",
+          "caption": "Monitor de cámaras, 12 AM"
         },
         {
-          "src": "fredbears-cam.png",
-          "alt": "Imagen de una cámara de seguridad con un animatrónico blanco.",
-          "caption": "Vista de cámara",
-          "span": 4
+          "src": "fredbears-pasillo.jpg",
+          "alt": "Un animatrónico en el suelo, al final de un pasillo de piso ajedrezado.",
+          "caption": "Pasillo"
+        },
+        {
+          "src": "fredbears-sombra.jpg",
+          "alt": "Un animatrónico en la penumbra, junto al pasillo.",
+          "caption": "En la penumbra"
+        },
+        {
+          "src": "fredbears-ojos.jpg",
+          "alt": "Dos puntos de luz en la oscuridad, con una figura amarilla detrás.",
+          "caption": "Ojos en la oscuridad"
+        },
+        {
+          "src": "fredbears-menu-puntero.jpg",
+          "alt": "El botón Start Night señalado con el láser del control.",
+          "caption": "Menú con puntero"
+        },
+        {
+          "src": "fredbears-monitor-1am.jpg",
+          "alt": "El monitor de cámaras a la 1 AM, con 73% de energía.",
+          "caption": "Monitor de cámaras, 1 AM"
+        },
+        {
+          "src": "fredbears-mano.jpg",
+          "alt": "La mano del jugador frente a una ventana oscura.",
+          "caption": "La mano del jugador"
+        },
+        {
+          "src": "fredbears-game-over.jpg",
+          "alt": "La pantalla de Game Over, con los botones Retry y Main Menu.",
+          "caption": "Game over"
         }
       ],
       "video": null
@@ -279,50 +294,122 @@
         {
           "src": "muro-contexto.png",
           "alt": "Fotografía del Muro de las Lágrimas: un muro de piedra entre la vegetación, con una señal de alto.",
-          "caption": "Fotografía del Muro de las Lágrimas",
-          "span": 6
+          "caption": "Fotografía del Muro de las Lágrimas"
         },
         {
-          "src": "muro-casa.png",
-          "alt": "Una casa verde de madera con una torre metálica detrás, en el entorno virtual.",
-          "caption": "Entorno del proyecto",
-          "span": 6
+          "src": "muro-paisaje-cactus.jpg",
+          "alt": "Un paisaje seco con cactus y una colina oscura al fondo.",
+          "caption": "Paisaje de cactus"
         },
         {
-          "src": "muro-creativo.png",
-          "alt": "Vista aérea del terreno árido con construcciones largas y cactus.",
-          "caption": "Desarrollo creativo",
-          "span": 6
+          "src": "muro-colina.jpg",
+          "alt": "Cactus en primer plano y una colina con el sol detrás.",
+          "caption": "Colina"
         },
         {
-          "src": "muro-tecnico.png",
-          "alt": "El editor de Unity con un terreno de montañas en la vista de escena.",
-          "caption": "Desarrollo técnico",
-          "span": 6
+          "src": "muro-camino.jpg",
+          "alt": "Un camino entre rocas oscuras, con un poste de luz al fondo.",
+          "caption": "Camino"
+        },
+        {
+          "src": "muro-casa-poste.jpg",
+          "alt": "Una casa pequeña sobre una colina, con cables de luz y nubes.",
+          "caption": "Casa en la colina"
+        },
+        {
+          "src": "muro-casa-larga.jpg",
+          "alt": "Una casa verde larga vista desde el camino, con una tortuga en primer plano.",
+          "caption": "Casa larga"
+        },
+        {
+          "src": "muro-torre-radar.jpg",
+          "alt": "Una torre de radar junto a una casa verde.",
+          "caption": "Torre de radar"
+        },
+        {
+          "src": "muro-bandera.jpg",
+          "alt": "Un edificio verde con una bandera de Estados Unidos.",
+          "caption": "Edificio con bandera"
+        },
+        {
+          "src": "muro-panel-restos.jpg",
+          "alt": "Un panel con fotografías de restos encontrados en el sitio.",
+          "caption": "Panel de restos"
+        },
+        {
+          "src": "muro-panel-interactivo.jpg",
+          "alt": "Un panel informativo y un objeto con brillo azul con el que se puede interactuar.",
+          "caption": "Panel y punto interactivo"
+        },
+        {
+          "src": "muro-testimonios.jpg",
+          "alt": "Un cartel que dice Testimonios y dos personajes dentro de una construcción de madera.",
+          "caption": "Sala de testimonios"
+        },
+        {
+          "src": "muro-galpon.jpg",
+          "alt": "El interior de un galpón de madera con varios personajes.",
+          "caption": "Galpón"
+        },
+        {
+          "src": "muro-galpon-panel.jpg",
+          "alt": "Un panel de texto y una cuadrícula de imágenes de objetos, dentro del galpón.",
+          "caption": "Panel de texto y objetos"
+        },
+        {
+          "src": "muro-oficina-radio.jpg",
+          "alt": "Dos personajes con uniforme verde sentados frente a equipos de radio y una máquina de escribir.",
+          "caption": "Oficina de radio"
+        },
+        {
+          "src": "muro-oficina-mapa.jpg",
+          "alt": "Una oficina con un mapa de las Galápagos y un archivador.",
+          "caption": "Oficina con mapa"
+        },
+        {
+          "src": "muro-foto-historica.jpg",
+          "alt": "El jugador sostiene una carpeta con una fotografía en blanco y negro.",
+          "caption": "Foto histórica"
+        },
+        {
+          "src": "muro-armas.jpg",
+          "alt": "Un personaje con uniforme junto a fusiles colgados en la pared.",
+          "caption": "Cuarto de armas"
+        },
+        {
+          "src": "muro-dormitorio.jpg",
+          "alt": "Un dormitorio con camas militares y personajes de pie.",
+          "caption": "Dormitorio"
+        },
+        {
+          "src": "muro-sala-radar.jpg",
+          "alt": "Una sala con un panel de texto, fotografías y la consola del radar.",
+          "caption": "Sala de radar"
+        },
+        {
+          "src": "muro-radar.jpg",
+          "alt": "La pantalla del radar dentro de la consola.",
+          "caption": "Pantalla de radar"
+        },
+        {
+          "src": "muro-mesa.jpg",
+          "alt": "Dos personajes sentados junto a una mesa de madera.",
+          "caption": "Mesa de madera"
         },
         {
           "src": "muro-objetivo.png",
           "alt": "Personajes dentro de una construcción de madera en la experiencia virtual.",
-          "caption": "Objetivo",
-          "span": 6
+          "caption": "Objetivo"
         },
         {
           "src": "muro-paisaje.png",
           "alt": "El interior de la construcción: mesas largas y paneles con fotografías de piezas.",
-          "caption": "Paisaje",
-          "span": 6
+          "caption": "Interior con mesas"
         },
         {
           "src": "muro-proceso.png",
           "alt": "El mismo interior en blanco y negro.",
-          "caption": "Proceso",
-          "span": 6
-        },
-        {
-          "src": "muro-entorno.png",
-          "alt": "Terreno con una construcción larga y vegetación seca.",
-          "caption": "Entorno",
-          "span": 6
+          "caption": "Proceso"
         }
       ],
       "video": null

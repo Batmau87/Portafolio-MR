@@ -46,6 +46,52 @@
   W.RVL = RVL;
   if (!booting && fx) fx.scan();
 
+  /* ---------- carruseles de imágenes ---------- */
+  qa('[data-car]').forEach(function (car) {
+    var track = qs('.car-track', car), slides = qa('.car-slide', track), th = qa('.car-th', car);
+    var prev = qs('.car-btn.prev', car), next = qs('.car-btn.next', car), cnt = qs('.car-count b', car);
+    var no = qs('.car-no', car), tx = qs('.car-tx', car), strip = qs('.car-thumbs', car);
+    var n = slides.length, cur = 0;
+    var reduce = W.matchMedia && W.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var pad2 = function (k) { return (k < 10 ? '0' : '') + k; };
+    function set(i) {
+      cur = i;
+      th.forEach(function (b, k) { b.classList.toggle('on', k === i); b.setAttribute('aria-current', k === i ? 'true' : 'false'); });
+      if (cnt) cnt.textContent = pad2(i + 1);
+      if (no) no.textContent = pad2(i + 1);
+      if (tx) tx.textContent = th[i] ? th[i].getAttribute('aria-label') : '';
+      if (prev) prev.disabled = i === 0;
+      if (next) next.disabled = i === n - 1;
+      var b = th[i];
+      if (b && strip && strip.scrollTo) strip.scrollTo({ left: Math.max(0, b.offsetLeft - (strip.clientWidth - b.offsetWidth) / 2), behavior: reduce ? 'auto' : 'smooth' });
+    }
+    function go(i, user) {
+      i = Math.max(0, Math.min(n - 1, i));
+      if (user && fx && i !== cur) fx.sfx.tick();
+      track.scrollTo({ left: i * track.clientWidth, behavior: reduce ? 'auto' : 'smooth' });
+      set(i);
+    }
+    var raf = 0;
+    track.addEventListener('scroll', function () {
+      if (raf) return;
+      raf = requestAnimationFrame(function () {
+        raf = 0;
+        var i = Math.round(track.scrollLeft / Math.max(1, track.clientWidth));
+        if (i !== cur && i >= 0 && i < n) set(i);
+      });
+    }, { passive: true });
+    if (prev) prev.addEventListener('click', function () { go(cur - 1, true); });
+    if (next) next.addEventListener('click', function () { go(cur + 1, true); });
+    th.forEach(function (b, k) { b.addEventListener('click', function () { go(k, true); }); });
+    track.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur - 1, true); }
+      else if (e.key === 'ArrowRight') { e.preventDefault(); go(cur + 1, true); }
+      else if (e.key === 'Home') { e.preventDefault(); go(0, true); }
+      else if (e.key === 'End') { e.preventDefault(); go(n - 1, true); }
+    });
+    W.addEventListener('resize', function () { track.scrollLeft = cur * track.clientWidth; });
+  });
+
   /* ---------- menú XMB ---------- */
   var xmb = qs('.xmb');
   var raw = D.getElementById('rvl-menu');

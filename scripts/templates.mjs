@@ -367,6 +367,32 @@ function contactSection(ctx, label, drip) {
   </section>`;
 }
 
+/** Carrusel de imágenes de un proyecto. Sin JS funciona como tira con desplazamiento y snap. */
+function carousel(gal, imgs, ctx, name) {
+  const n = gal.length;
+  const ar = (im) => `${im.width}/${im.height}`;
+  const slides = gal.map((g, i) => {
+    const im = imgs[g.src];
+    return `<li class="car-slide" id="${esc(ctx.lang)}-car-${i}" role="group" aria-roledescription="slide" aria-label="${i + 1} / ${n}" data-i="${i}">${pic(im, { alt: g.alt || '', sizes: '(min-width: 1200px) 1100px, 100vw', eager: i === 0 }, ctx.root)}</li>`;
+  }).join('');
+  const thumbs = gal.map((g, i) => {
+    const im = imgs[g.src];
+    const v = im.variants[0];
+    return `<button type="button" class="car-th${i === 0 ? ' on' : ''}" data-i="${i}" aria-label="${esc(g.caption || String(i + 1))}"><img src="${ctx.root}${v.file}" alt="" width="96" height="${Math.round(96 * im.height / im.width)}" loading="lazy" decoding="async"></button>`;
+  }).join('');
+  const first = gal[0];
+  return `<div class="car" data-car role="region" aria-roledescription="carousel" aria-label="${esc(name)}">
+    <div class="car-stage">
+      <ul class="car-track" tabindex="0">${slides}</ul>
+      <button type="button" class="car-btn prev glass" aria-label="${ctx.lang === 'en' ? 'Previous image' : 'Imagen anterior'}" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button type="button" class="car-btn next glass" aria-label="${ctx.lang === 'en' ? 'Next image' : 'Imagen siguiente'}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      <span class="car-count mono glass" aria-hidden="true"><b>01</b> / ${pad(n)}</span>
+    </div>
+    <p class="car-cap" aria-live="polite"><span class="mono mu car-no">01</span><span class="car-tx">${esc(first.caption || '')}</span></p>
+    <div class="car-thumbs" aria-label="${ctx.lang === 'en' ? 'Thumbnails' : 'Miniaturas'}">${thumbs}</div>
+  </div>`;
+}
+
 export function renderProject(ctx, { project: p, index, projects, images }) {
   const { site, ui } = ctx;
   const imgs = images[p.slug] || {};
@@ -398,11 +424,7 @@ export function renderProject(ctx, { project: p, index, projects, images }) {
   ${sec('Notes', esc(ui.notesSub), notes.length ? `<div class="grid nar">${notes.map(([k, v]) => `<div><h3 class="mono">${k}</h3><p>${esc(v)}</p></div>`).join('')}</div>` : '')}
   ${sec('Videos', `${(p.videos || []).length} shorts`, has(p.videos) ? `<div class="shorts">${p.videos.map((v, i) => `<div class="vid short"><iframe src="https://www.youtube-nocookie.com/embed/${esc(v.youtube)}" title="${esc(p.name)}, ${ui.videoTitle} ${i + 1}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`).join('')}</div>` : '')}
   ${sec('Video', '', p.video?.youtube ? `<div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/${esc(p.video.youtube)}" title="${esc(p.name)}, ${ui.videoTitle}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>` : '')}
-  ${sec('Gallery', `${pad(gal.length)} frames`, gal.length ? `<div class="grid proc gal">${gal.map((g, i) => {
-    const im = imgs[g.src];
-    const span = g.span || (im.width / im.height > 1.3 ? 6 : 4);
-    return `<figure class="s${span} tl"><div class="ph${/\.png$/i.test(g.src) && g.src.includes('logo') ? ' fit' : ''}" style="aspect-ratio:${im.width}/${im.height}">${pic(im, { alt: g.alt || '', sizes: `(min-width: 861px) ${Math.round((span / 12) * 100)}vw, 100vw` }, ctx.root)}</div>${has(g.caption) ? `<figcaption class="cap"><span class="mono mu">${pad(i + 1)}</span><span>${esc(g.caption)}</span></figcaption>` : ''}</figure>`;
-  }).join('')}</div>` : '')}
+  ${sec('Gallery', `${pad(gal.length)} frames`, gal.length ? carousel(gal, imgs, ctx, p.name) : '')}
   ${sec(has(p.links) && has(p.credits) ? 'Links & credits' : has(p.links) ? 'Links' : 'Credits', '', has(p.links) || has(p.credits) ? `<div class="grid nar">
     ${has(p.links) ? `<div><h3 class="mono">Links</h3><ul class="plain">${p.links.map((l) => `<li><a class="ul" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a></li>`).join('')}</ul></div>` : ''}
     ${has(p.credits) ? `<div><h3 class="mono">Credits</h3><ul class="plain">${p.credits.map((c) => `<li>${c.url ? `<a class="ul" href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.name)}</a>` : esc(c.name)}${has(c.role) ? `<span class="mu">, ${esc(c.role)}</span>` : ''}</li>`).join('')}</ul></div>` : ''}

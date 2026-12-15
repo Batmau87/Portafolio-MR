@@ -157,20 +157,44 @@
         }
       ],
       "cover": {
-        "alt": "A dark room in the pizzeria with a green screen and a control desk, seen in virtual reality."
+        "alt": "An animatronic with a hat in a dark checkered hallway."
       },
       "gallery": [
         {
-          "alt": "The control desk with monitors and buttons, in the pizzeria office.",
-          "caption": "Desk"
+          "alt": "The title One Night at FredBear's with the Start Night button.",
+          "caption": "Main menu"
         },
         {
-          "alt": "A dark checkered hallway with an animatronic at the end.",
+          "alt": "The camera monitor and the office map at 12 AM, with 99% power.",
+          "caption": "Camera monitor, 12 AM"
+        },
+        {
+          "alt": "An animatronic on the floor at the end of a checkered hallway.",
           "caption": "Hallway"
         },
         {
-          "alt": "A security camera image of a white animatronic.",
-          "caption": "Camera view"
+          "alt": "An animatronic in the dark, next to the hallway.",
+          "caption": "In the dark"
+        },
+        {
+          "alt": "Two points of light in the dark, with a yellow figure behind them.",
+          "caption": "Eyes in the dark"
+        },
+        {
+          "alt": "The Start Night button pointed at with the controller laser.",
+          "caption": "Menu with pointer"
+        },
+        {
+          "alt": "The camera monitor at 1 AM, with 73% power.",
+          "caption": "Camera monitor, 1 AM"
+        },
+        {
+          "alt": "The player's hand in front of a dark window.",
+          "caption": "The player's hand"
+        },
+        {
+          "alt": "The Game Over screen, with Retry and Main Menu buttons.",
+          "caption": "Game over"
         }
       ]
     },
@@ -217,32 +241,96 @@
           "caption": "Photograph of the Muro de las Lágrimas"
         },
         {
-          "alt": "A green wooden house with a metal tower behind it, in the virtual environment.",
-          "caption": "Project environment"
+          "alt": "A dry landscape with cacti and a dark hill in the background.",
+          "caption": "Cactus landscape"
         },
         {
-          "alt": "Aerial view of the dry terrain with long buildings and cacti.",
-          "caption": "Creative development"
+          "alt": "Cacti in the foreground and a hill with the sun behind it.",
+          "caption": "Hill"
         },
         {
-          "alt": "The Unity editor with a mountain terrain in the scene view.",
-          "caption": "Technical development"
+          "alt": "A path between dark rocks, with a utility pole in the distance.",
+          "caption": "Path"
+        },
+        {
+          "alt": "A small house on a hill, with power lines and clouds.",
+          "caption": "House on the hill"
+        },
+        {
+          "alt": "A long green house seen from the path, with a tortoise in the foreground.",
+          "caption": "Long house"
+        },
+        {
+          "alt": "A radar tower next to a green house.",
+          "caption": "Radar tower"
+        },
+        {
+          "alt": "A green building with a United States flag.",
+          "caption": "Building with a flag"
+        },
+        {
+          "alt": "A panel with photographs of remains found at the site.",
+          "caption": "Panel of remains"
+        },
+        {
+          "alt": "An information panel and an object with a blue glow that you can interact with.",
+          "caption": "Panel and interactive point"
+        },
+        {
+          "alt": "A sign that reads \"Testimonios\" and two characters inside a wooden building.",
+          "caption": "Testimonies room"
+        },
+        {
+          "alt": "The inside of a wooden hall with several characters.",
+          "caption": "Barracks hall"
+        },
+        {
+          "alt": "A text panel and a grid of images of objects, inside the hall.",
+          "caption": "Text panel and objects"
+        },
+        {
+          "alt": "Two characters in green uniforms sitting in front of radio equipment and a typewriter.",
+          "caption": "Radio office"
+        },
+        {
+          "alt": "An office with a map of the Galápagos and a filing cabinet.",
+          "caption": "Office with a map"
+        },
+        {
+          "alt": "The player holds a clipboard with a black and white photograph.",
+          "caption": "Historical photo"
+        },
+        {
+          "alt": "A character in uniform next to rifles hanging on the wall.",
+          "caption": "Gun room"
+        },
+        {
+          "alt": "A dormitory with military beds and standing characters.",
+          "caption": "Dormitory"
+        },
+        {
+          "alt": "A room with a text panel, photographs and the radar console.",
+          "caption": "Radar room"
+        },
+        {
+          "alt": "The radar screen inside the console.",
+          "caption": "Radar screen"
+        },
+        {
+          "alt": "Two characters sitting next to a wooden table.",
+          "caption": "Wooden table"
         },
         {
           "alt": "Characters inside a wooden building in the virtual experience.",
-          "caption": "Objective"
+          "caption": "Goal"
         },
         {
-          "alt": "The building interior: long tables and panels with photographs of pieces.",
-          "caption": "Landscape"
+          "alt": "The inside of the building: long tables and panels with photographs of pieces.",
+          "caption": "Interior with tables"
         },
         {
           "alt": "The same interior in black and white.",
           "caption": "Process"
-        },
-        {
-          "alt": "Terrain with a long building and dry vegetation.",
-          "caption": "Environment"
         }
       ]
     },
