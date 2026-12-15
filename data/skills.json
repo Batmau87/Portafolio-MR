@@ -1,0 +1,193 @@
+{
+  "_nota": "Cada área tiene items. Un item: { \"name\": \"Maya\", \"level\": \"diario | cómodo | aprendiendo\", \"did\": \"qué has hecho con eso, en una frase\", \"projects\": [\"slug-de-proyecto\"] }. Las áreas sin items no se publican.",
+  "areas": [
+    {
+      "id": "videojuegos",
+      "name": "Videojuegos",
+      "items": [
+        {
+          "name": "Unity",
+          "level": null,
+          "did": "IA de enemigos por oportunidades, jugador en primera persona con físicas satisfactorias, autos básicos, mecánicas de disparo e IA con NavMesh.",
+          "projects": [
+            "one-night-at-fredbears"
+          ]
+        },
+        {
+          "name": "Godot",
+          "level": null
+        },
+        {
+          "name": "C#, Java y JavaScript",
+          "level": null,
+          "did": "Los conozco y los uso para programar."
+        },
+        {
+          "name": "Processing",
+          "level": null,
+          "did": "Aplicaciones interactivas con enfoque artístico."
+        },
+        {
+          "name": "Git",
+          "level": null,
+          "did": "Lo uso para trabajar en equipo."
+        }
+      ],
+      "label": "Videojuegos"
+    },
+    {
+      "id": "vr",
+      "name": "Realidad virtual",
+      "items": [
+        {
+          "name": "XR Interaction Toolkit y VR Framework",
+          "level": null,
+          "did": "Interacciones y gameplay en VR con Unity.",
+          "projects": [
+            "muro-de-las-lagrimas-vr",
+            "one-night-at-fredbears"
+          ]
+        },
+        {
+          "name": "Optimización para VR",
+          "level": null,
+          "did": "LODs, mallas, texturas e iluminación.",
+          "projects": [
+            "muro-de-las-lagrimas-vr"
+          ]
+        }
+      ],
+      "label": "Realidad virtual"
+    },
+    {
+      "id": "3d",
+      "name": "3D",
+      "items": [
+        {
+          "name": "Blender",
+          "level": null,
+          "did": "Hard surface, escultura, retopología, UVs, texturizado, animación, iluminación, render y rigging básico. Me especializo en Eevee y Cycles.",
+          "projects": [
+            "muro-de-las-lagrimas-vr"
+          ]
+        },
+        {
+          "name": "ZBrush",
+          "level": null,
+          "did": "Escultura. Me manejo muy bien."
+        },
+        {
+          "name": "Maya",
+          "level": null,
+          "did": "Render con Arnold."
+        }
+      ],
+      "label": "Modelado y texturizado 3D"
+    },
+    {
+      "id": "motion",
+      "name": "Motion y audiovisual",
+      "items": [
+        {
+          "name": "After Effects",
+          "level": null,
+          "did": "Motion graphics. Me manejo excelente con el programa.",
+          "projects": [
+            "cortos-animados"
+          ]
+        },
+        {
+          "name": "Premiere, DaVinci y Sony Vegas",
+          "level": null,
+          "did": "Edición de video."
+        },
+        {
+          "name": "Sonido y música",
+          "level": null,
+          "did": "Música compuesta en Reaper y dividida por instrumentos.",
+          "projects": [
+            "nestfall"
+          ]
+        }
+      ],
+      "label": "Motion y audiovisual"
+    },
+    {
+      "id": "diseno",
+      "name": "Diseño",
+      "items": [
+        {
+          "name": "Photoshop, GIMP, Illustrator y Figma",
+          "level": null,
+          "did": "Branding, interfaces (UI) y diagramación.",
+          "projects": [
+            "nestfall"
+          ]
+        }
+      ],
+      "label": "Diseño"
+    },
+    {
+      "id": "fotografia",
+      "name": "Fotografía",
+      "items": []
+    },
+    {
+      "id": "impresion-3d",
+      "name": "Impresión 3D",
+      "items": []
+    },
+    {
+      "id": "electronica",
+      "name": "Electrónica",
+      "items": [
+        {
+          "name": "Arduino y Processing",
+          "level": null,
+          "did": "Interfaces con sensores de luz, movimiento, proximidad, humedad y presión, además de bobinas y joysticks."
+        }
+      ],
+      "label": "Electrónica y Arduino"
+    },
+    {
+      "id": "idiomas",
+      "name": "Idiomas",
+      "items": [
+        {
+          "name": "Inglés",
+          "level": null,
+          "did": "Nivel avanzado."
+        }
+      ],
+      "label": "Inglés avanzado"
+    },
+    {
+      "id": "equipo",
+      "name": "Trabajo en equipo",
+      "items": [
+        {
+          "name": "Git y Miro",
+          "level": null,
+          "did": "Para organizarme en equipo. Desarrollé Nestfall en equipo y el Muro de las Lágrimas junto a Arqueología.",
+          "projects": [
+            "nestfall",
+            "muro-de-las-lagrimas-vr"
+          ]
+        }
+      ],
+      "home": false
+    },
+    {
+      "id": "otras",
+      "name": "Otras",
+      "items": [
+        {
+          "name": "Pintura y manualidades",
+          "level": null,
+          "did": "Pintura en acrílico y acuarela. Personalizo mis figuras para hacerlas únicas."
+        }
+      ],
+      "label": "Pintura y manualidades"
+    }
+  ]
+}

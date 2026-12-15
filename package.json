@@ -1,0 +1,15 @@
+{
+  "name": "rvl-portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Portafolio de RVL by Mauricio Rivera. Sitio estático generado desde data/*.json.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "sharp": "^0.33.5"
+  }
+}

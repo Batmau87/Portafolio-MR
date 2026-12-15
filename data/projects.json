@@ -1,0 +1,504 @@
+{
+  "_nota": "Un proyecto nuevo = un bloque nuevo en 'projects'. Las imágenes van en src/img/<slug>/ y aquí se escriben solo por nombre de archivo. Todo campo en null o vacío simplemente no se muestra. Con 'published': false el proyecto no sale en el sitio.",
+  "projects": [
+    {
+      "slug": "nestfall",
+      "name": "Nestfall",
+      "published": true,
+      "featured": true,
+      "type": [
+        "videojuego"
+      ],
+      "year": "2026",
+      "duration": "Enero a diciembre de 2026",
+      "status": "Early access / beta",
+      "context": "Tesis de la carrera.",
+      "team": "Lo desarrollé junto a Sebastián Pérez.",
+      "summary": "Videojuego multijugador asimétrico de hormigas mineras contra su Reina infectada.",
+      "role": "Programación, diseño, UI, música y modelos de ítems",
+      "did": [
+        "Cueva procedural: semilla, tamaño de las salas, sistema de minado y de minerales.",
+        "Apartado visual: logo, paneles de UI, tipografías y póster.",
+        "Música compuesta en Reaper y dividida por instrumentos.",
+        "Modelos de ítems (pistola, escopeta, rifle y radar) y búsqueda de modelos externos en Sketchfab.",
+        "Diseño de mecánicas y balance."
+      ],
+      "tools": [
+        "Unity",
+        "Photon Fusion 2",
+        "Blender",
+        "Maya",
+        "Reaper"
+      ],
+      "specs": {},
+      "challenge": null,
+      "solution": null,
+      "learned": null,
+      "results": [],
+      "links": [],
+      "credits": [
+        {
+          "name": "Sebastián Pérez",
+          "role": "codesarrollo"
+        }
+      ],
+      "cover": {
+        "src": "nestfall-arte-hormiga.jpg",
+        "alt": "Una hormiga minera con casco amarillo y pico azul, con una mosca sobre el casco, dentro de la cueva."
+      },
+      "gallery": [
+        {
+          "src": "nestfall-paso-picar.jpg",
+          "alt": "Una hormiga minera picando una roca con cristales verdes.",
+          "caption": "Picando una roca",
+          "span": 6
+        },
+        {
+          "src": "nestfall-paso-bajar.jpg",
+          "alt": "Dos hormigas mineras junto a una roca con cristales verdes y una plataforma con símbolo verde.",
+          "caption": "Dos hormigas, una roca y la cueva",
+          "span": 6
+        },
+        {
+          "src": "nestfall-zona-2.jpg",
+          "alt": "Rocas con cristales rojos y fósforos en el suelo de la cueva.",
+          "caption": "Zona 2",
+          "span": 6
+        },
+        {
+          "src": "nestfall-zona-3.jpg",
+          "alt": "Cueva con vetas de lava brillantes entre la tierra.",
+          "caption": "Zona 3",
+          "span": 6
+        },
+        {
+          "src": "nestfall-arte-reina.jpg",
+          "alt": "La Reina infectada, una hormiga marrón con hongos amarillos creciendo en el cuerpo.",
+          "caption": "La Reina infectada",
+          "span": 6
+        },
+        {
+          "src": "nestfall-lobby.jpg",
+          "alt": "El lobby del juego, una sala con luces cálidas y objetos de la colonia.",
+          "caption": "Lobby",
+          "span": 6
+        },
+        {
+          "src": "nestfall-base-tienda.jpg",
+          "alt": "La tienda de la base, una caseta de madera sobre la tierra, con una hormiga al lado.",
+          "caption": "Base y tienda",
+          "span": 6
+        },
+        {
+          "src": "nestfall-hormiga.png",
+          "alt": "Render de la cabeza de la hormiga minera con casco amarillo y una mosca encima.",
+          "caption": "Hormiga minera",
+          "span": 3
+        },
+        {
+          "src": "nestfall-reina.png",
+          "alt": "Render de la cabeza de la Reina infectada con hongos amarillos.",
+          "caption": "Reina",
+          "span": 3
+        },
+        {
+          "src": "nestfall-portada.jpg",
+          "alt": "Arte de portada: hormigas mineras en un túnel con la Reina al fondo.",
+          "caption": "Portada",
+          "span": 4
+        },
+        {
+          "src": "posternestfall2.png",
+          "alt": "Póster de Nestfall: a game by Sebastián Pérez & Mauricio Rivera.",
+          "caption": "Póster",
+          "span": 4
+        },
+        {
+          "src": "nestfall-logo.png",
+          "alt": "Logo de Nestfall: letras amarillas sobre una hoja verde, con una hormiga con casco.",
+          "caption": "Logo",
+          "span": 4
+        }
+      ],
+      "video": null,
+      "logo": {
+        "src": "nestfall-logo.png",
+        "alt": "Logo de Nestfall"
+      }
+    },
+    {
+      "slug": "one-night-at-fredbears",
+      "name": "One Night at FredBear's",
+      "published": true,
+      "featured": true,
+      "type": [
+        "vr",
+        "videojuego"
+      ],
+      "year": "2024",
+      "duration": "Enero a mayo de 2024",
+      "status": "Terminado",
+      "context": "Trabajo para la clase de Programación en Diseño.",
+      "team": null,
+      "summary": "Juego de terror en realidad virtual hecho en Unity.",
+      "role": "Developer principal",
+      "did": [
+        "Mecánicas de los animatrónicos, con movimiento por oportunidades como en los FNaF originales.",
+        "Diseño del interior y del edificio de la pizzería.",
+        "Programación de las cámaras.",
+        "Todo el proyecto en general."
+      ],
+      "tools": [
+        "Unity",
+        "Meta Quest 2",
+        "XR Runtime",
+        "VR Interaction Framework"
+      ],
+      "specs": {},
+      "challenge": "Hacer ingeniería inversa del movimiento de los animatrónicos.",
+      "solution": "Estudié cómo se mueven en los FNaF originales (por oportunidades cada cierto número de segundos) para dar el sentimiento más auténtico posible.",
+      "learned": "Aprendí a programar el movimiento por oportunidades. Me habría gustado usar modelos de los animatrónicos hechos por mí, pero no alcanzó el tiempo. También habría hecho la atmósfera más tensa y habría dado mejor las instrucciones.",
+      "results": [
+        {
+          "label": "Playtests",
+          "value": "En la Casa Abierta de la USFQ. Salió a la luz que la gente se perdía y no sabía qué hacer."
+        }
+      ],
+      "links": [],
+      "credits": [
+        {
+          "name": "Steel Wool Studios",
+          "role": "modelos de Fredbear y Springbonnie"
+        },
+        {
+          "name": "The Joy of Creation",
+          "role": "modelo de Ignited Freddy"
+        }
+      ],
+      "cover": {
+        "src": "fredbears-main.png",
+        "alt": "Una habitación oscura de la pizzería con una pantalla verde y un escritorio de control, vista en realidad virtual."
+      },
+      "gallery": [
+        {
+          "src": "fredbears-desk.png",
+          "alt": "El escritorio de control con monitores y botones, en la oficina de la pizzería.",
+          "caption": "Escritorio",
+          "span": 8
+        },
+        {
+          "src": "fredbears-hall.png",
+          "alt": "Un pasillo oscuro de piso ajedrezado con un animatrónico al fondo.",
+          "caption": "Pasillo",
+          "span": 4
+        },
+        {
+          "src": "fredbears-cam.png",
+          "alt": "Imagen de una cámara de seguridad con un animatrónico blanco.",
+          "caption": "Vista de cámara",
+          "span": 4
+        }
+      ],
+      "video": null
+    },
+    {
+      "slug": "muro-de-las-lagrimas-vr",
+      "name": "Muro de las Lágrimas VR",
+      "published": true,
+      "featured": true,
+      "type": [
+        "vr"
+      ],
+      "year": "2024 a 2025",
+      "duration": "Julio de 2024 a abril de 2025",
+      "status": "Terminado y lanzado",
+      "context": "Proyecto académico con Arqueología de la USFQ: una experiencia educativa en realidad virtual sobre el sitio arqueológico Muro de las Lágrimas, en las Islas Galápagos. Trabajé con docentes e investigadores de Arqueología y Artes Plásticas.",
+      "team": "Fui el único desarrollador del proyecto.",
+      "summary": "Experiencia de realidad virtual hecha junto a Arqueología de la USFQ.",
+      "role": "Desarrollador de toda la aplicación VR",
+      "did": [
+        "Toda la aplicación VR, sin otro desarrollador.",
+        "Optimización de assets e iluminación.",
+        "Diseño de interacciones y de gameplay."
+      ],
+      "tools": [
+        "Unity",
+        "C#",
+        "Blender",
+        "XR Interaction Toolkit",
+        "VR Framework"
+      ],
+      "specs": {},
+      "challenge": "Pasar los assets originales de Unreal Engine 5, diseñar la experiencia del jugador y algunas interacciones.",
+      "solution": null,
+      "learned": "Ampliaría mucho más la experiencia con todo lo que aprendí con Nestfall. Aprendí a trabajar con gente de un área ajena a la mía para volver realidad sus ideas.",
+      "results": [
+        {
+          "label": "Exposición",
+          "value": "Galería Q de la USFQ, 21 de abril de 2025"
+        }
+      ],
+      "links": [
+        {
+          "label": "Publicación en USFQ Data Hub",
+          "url": "https://www.usfqdatahub.org/muro-de-las-lagrimas"
+        }
+      ],
+      "credits": [
+        {
+          "name": "Fernando Astudillo",
+          "role": "Arqueología USFQ"
+        },
+        {
+          "name": "Mark Bueno",
+          "role": "tutor, coordinador de Medios Interactivos"
+        }
+      ],
+      "cover": {
+        "src": "muro-resultado.png",
+        "alt": "Una casa de madera oscura con postes de luz y cactus bajo un cielo con nubes, en la experiencia de realidad virtual."
+      },
+      "gallery": [
+        {
+          "src": "muro-contexto.png",
+          "alt": "Fotografía del Muro de las Lágrimas: un muro de piedra entre la vegetación, con una señal de alto.",
+          "caption": "Fotografía del Muro de las Lágrimas",
+          "span": 6
+        },
+        {
+          "src": "muro-casa.png",
+          "alt": "Una casa verde de madera con una torre metálica detrás, en el entorno virtual.",
+          "caption": "Entorno del proyecto",
+          "span": 6
+        },
+        {
+          "src": "muro-creativo.png",
+          "alt": "Vista aérea del terreno árido con construcciones largas y cactus.",
+          "caption": "Desarrollo creativo",
+          "span": 6
+        },
+        {
+          "src": "muro-tecnico.png",
+          "alt": "El editor de Unity con un terreno de montañas en la vista de escena.",
+          "caption": "Desarrollo técnico",
+          "span": 6
+        },
+        {
+          "src": "muro-objetivo.png",
+          "alt": "Personajes dentro de una construcción de madera en la experiencia virtual.",
+          "caption": "Objetivo",
+          "span": 6
+        },
+        {
+          "src": "muro-paisaje.png",
+          "alt": "El interior de la construcción: mesas largas y paneles con fotografías de piezas.",
+          "caption": "Paisaje",
+          "span": 6
+        },
+        {
+          "src": "muro-proceso.png",
+          "alt": "El mismo interior en blanco y negro.",
+          "caption": "Proceso",
+          "span": 6
+        },
+        {
+          "src": "muro-entorno.png",
+          "alt": "Terreno con una construcción larga y vegetación seca.",
+          "caption": "Entorno",
+          "span": 6
+        }
+      ],
+      "video": null
+    },
+    {
+      "slug": "mecha",
+      "name": "Mecha",
+      "published": false,
+      "featured": false,
+      "type": [
+        "3d"
+      ],
+      "year": "2024",
+      "duration": null,
+      "status": "Terminado",
+      "context": null,
+      "team": null,
+      "summary": "Modelado y texturizado 3D de un mecha a partir de un concept.",
+      "role": "Modelado y texturizado",
+      "did": [],
+      "tools": [],
+      "specs": {},
+      "challenge": null,
+      "solution": null,
+      "learned": null,
+      "results": [],
+      "links": [],
+      "credits": [
+        {
+          "name": "Jake Parker",
+          "role": "concept",
+          "url": "https://www.mrjakeparker.com/robots"
+        }
+      ],
+      "cover": {
+        "src": "mecha-main.png",
+        "alt": "Render del mecha texturizado sobre una plataforma."
+      },
+      "gallery": [
+        {
+          "src": "mecha-concept.png",
+          "alt": "Concept art del mecha en tonos rojos.",
+          "caption": "Concept de partida",
+          "span": 4
+        }
+      ],
+      "video": null
+    },
+    {
+      "slug": "demon-yasuo",
+      "name": "Demon Yasuo",
+      "published": false,
+      "featured": false,
+      "type": [
+        "3d"
+      ],
+      "year": "2024",
+      "duration": null,
+      "status": null,
+      "context": null,
+      "team": null,
+      "summary": null,
+      "role": null,
+      "did": [],
+      "tools": [],
+      "specs": {},
+      "challenge": null,
+      "solution": null,
+      "learned": null,
+      "results": [],
+      "links": [],
+      "credits": [],
+      "cover": {
+        "src": "demon-yasuo-main.png",
+        "alt": "Modelo 3D de Demon Yasuo sobre fondo azul."
+      },
+      "gallery": [
+        {
+          "src": "demon-yasuo-angles.png",
+          "alt": "Cuatro ángulos del modelo de Demon Yasuo.",
+          "caption": "Ángulos",
+          "span": 12
+        }
+      ],
+      "video": null
+    },
+    {
+      "slug": "cozy-isometric-room",
+      "name": "Cozy Isometric Room",
+      "published": false,
+      "featured": false,
+      "type": [
+        "3d"
+      ],
+      "year": "2024",
+      "duration": null,
+      "status": null,
+      "context": null,
+      "team": null,
+      "summary": null,
+      "role": null,
+      "did": [],
+      "tools": [],
+      "specs": {},
+      "challenge": null,
+      "solution": null,
+      "learned": null,
+      "results": [],
+      "links": [],
+      "credits": [
+        {
+          "name": "Katherine Tromsa",
+          "role": "concept"
+        }
+      ],
+      "cover": null,
+      "gallery": [],
+      "video": null
+    },
+    {
+      "slug": "cortos-animados",
+      "name": "Cortos Animados",
+      "published": true,
+      "featured": false,
+      "type": [
+        "motion"
+      ],
+      "year": "2025",
+      "duration": null,
+      "status": "Terminado",
+      "context": "Proyectos de medio semestre para la materia de Video y Motion Graphics.",
+      "team": null,
+      "summary": "Tres cortos animados en After Effects.",
+      "role": "Animación y conceptualización",
+      "did": [
+        "Me dieron tres prompts, cada uno describía un artefacto distinto de origen arqueológico, y animé uno por prompt."
+      ],
+      "tools": [
+        "After Effects",
+        "Photoshop"
+      ],
+      "specs": {},
+      "challenge": "Trasladar el concepto y la función de cada artefacto a una animación.",
+      "solution": null,
+      "learned": "Aprendí a convertir conceptos fríos en cortos que llaman la atención, con una composición clara.",
+      "results": [],
+      "links": [],
+      "credits": [],
+      "cover": null,
+      "gallery": [],
+      "video": null,
+      "videos": [
+        {
+          "youtube": "aSOVseZMSXU",
+          "short": true
+        },
+        {
+          "youtube": "_hKlCKL9Dx8",
+          "short": true
+        },
+        {
+          "youtube": "kSml3DPZYfE",
+          "short": true
+        }
+      ]
+    },
+    {
+      "slug": "punteria",
+      "name": "Puntería",
+      "published": false,
+      "featured": false,
+      "type": [
+        "videojuego"
+      ],
+      "year": "2023",
+      "duration": null,
+      "status": null,
+      "context": null,
+      "team": null,
+      "summary": null,
+      "role": null,
+      "did": [],
+      "tools": [],
+      "specs": {},
+      "challenge": null,
+      "solution": null,
+      "learned": null,
+      "results": [],
+      "links": [],
+      "credits": [],
+      "cover": null,
+      "gallery": [],
+      "video": null
+    }
+  ]
+}

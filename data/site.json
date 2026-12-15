@@ -1,0 +1,50 @@
+{
+  "lang": "es",
+  "name": "RVL",
+  "owner": "Mauricio Rivera",
+  "role": "Diseñador multimedia",
+  "city": "Quito, Ecuador",
+  "url": "",
+  "description": "Portafolio de Mauricio Rivera, diseñador multimedia en Quito. Videojuegos, realidad virtual, 3D y motion.",
+  "contact": {
+    "email": "maurv23business@gmail.com",
+    "instagram": "https://www.instagram.com/rvl_studio_/",
+    "channel": "https://www.youtube.com/@RVL_Studio-v2n",
+    "linkedin": "https://www.linkedin.com/in/mauriciorivera04",
+    "github": null,
+    "itch": "https://rvl-studio.itch.io",
+    "artstation": null,
+    "cv": "cv/CV-Mauricio-Rivera.pdf"
+  },
+  "about": {
+    "photo": {
+      "src": "mauricio.png",
+      "alt": "Retrato de Mauricio Rivera"
+    },
+    "paragraphs": [
+      "Soy diseñador de medios interactivos y vivo en Quito. Hago videojuegos, experiencias de realidad virtual, 3D y motion graphics.",
+      "Me gusta llevar una idea de principio a fin: programarla en Unity, modelarla en Blender y darle cara con diseño y animación. Trabajo bien en equipo, también con gente de otras áreas, como con Arqueología en el Muro de las Lágrimas.",
+      "Fuera de la pantalla pinto con acrílico y acuarela, y personalizo mis figuras para que sean únicas."
+    ],
+    "education": "Diseño de Medios Interactivos en la USFQ, con subespecialización en Animación 3D. Me gradúo en febrero de 2027.",
+    "lookingFor": "Busco trabajo como desarrollador en Unity, diseñador gráfico o modelador y texturizador 3D. Remoto de preferencia, presencial solo en Quito.",
+    "experience": [
+      "Desarrollo de Muro de las Lágrimas VR para la USFQ",
+      "Modelos 3D para la colección final de Camila Díaz",
+      "Desarrollo de Nestfall, mi proyecto de tesis"
+    ],
+    "courses": [
+      "NTT DATA UX/UI Bootcamp, 2025",
+      "SITECORE Workshop, 2025"
+    ],
+    "certificates": [
+      "Foundations of User Experience (UX) Design"
+    ],
+    "publications": [
+      {
+        "name": "Publicación del Muro de las Lágrimas",
+        "url": "https://www.usfqdatahub.org/muro-de-las-lagrimas"
+      }
+    ]
+  }
+}
